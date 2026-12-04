@@ -10,6 +10,7 @@ float* matrixDET3x3(float* A, int n);
 float* adjoint(float* A, int n);
 float* matrixINV3x3(float* A, int n);
 float* pseudoInverse(float* A, int rows, int cols);
+float* matrixInverse(float* A, int n);
 
 
 
